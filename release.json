@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "0.36",
-  "apk": "Matchday-TV-0.36.apk",
-  "size": 5594175,
-  "sha256": "597738dc68b898dd772909626cf84adb97795a2ce8e07b0be7205e2ce2a55f28",
-  "notes": "Checks for updates at launch and on return after 15 minutes. Failed checks can retry at the next launch."
+  "versionCode": 37,
+  "versionName": "0.37",
+  "apk": "Matchday-TV-0.37.apk",
+  "size": 5688383,
+  "sha256": "46bf268cb7b70a1c6f274f67963474b90477fac71b5ac4a9c92d0e79984cb7d8",
+  "notes": "Shared mobile and TV themes, three new palettes, and swipe-to-close for mobile channel and settings panels."
 }
