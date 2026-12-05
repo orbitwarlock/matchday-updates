@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32",
-  "apk": "Matchday-TV-0.32.apk",
-  "size": 5590079,
-  "sha256": "9227004bec6c1426171320c3d5a7136f6ebbf5847a8cbdd093960ca9c5ce2425",
-  "notes": "Sets the Matchday GitHub Pages feed as the default update source for Android TV."
+  "versionCode": 34,
+  "versionName": "0.34",
+  "apk": "Matchday-TV-0.34.apk",
+  "size": 5594175,
+  "sha256": "5ff6cf0a5a3d5c8dc486271e4c897d4ba15ee3d110f57729e4398383877085d5",
+  "notes": "Adds an in-app update popup that waits until you return to the scoreboard."
 }
