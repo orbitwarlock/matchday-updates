@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "0.35",
-  "apk": "Matchday-Android-0.35.apk",
-  "size": 5610394,
-  "sha256": "9e619e07662d834b773550e8634b28e71c0ae1a4d909e318d1a4a302a3c2ec86",
-  "notes": "Swipe down to close Channels and Settings, use your theme in both panels, and stop streams from the player. Refines panel and player transitions."
+  "versionCode": 36,
+  "versionName": "0.36",
+  "apk": "Matchday-Android-0.36.apk",
+  "size": 5577626,
+  "sha256": "f537007150d616536d28066f12a58e43a097afe2d8570168c8e7910c644c0ff6",
+  "notes": "Checks for updates at launch and on return after 15 minutes. Failed checks can retry at the next launch."
 }
