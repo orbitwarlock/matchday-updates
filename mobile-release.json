@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32",
-  "apk": "Matchday-Android-0.32.apk",
+  "versionCode": 33,
+  "versionName": "0.33",
+  "apk": "Matchday-Android-0.33.apk",
   "size": 5573530,
-  "sha256": "501f37c94fe27be87b3dc344612b809b757791992d87755c7a40e436b663d562",
-  "notes": "Adds automatic update checks and in-app installation for Android phones."
+  "sha256": "b15c953e0d9b5ad7c05dcb85f681e4786ec40db3c99f3e5af6e2c1e89aca523a",
+  "notes": "Swipe between Yesterday, Today and Upcoming on Android phones. Tap any date tab to switch directly."
 }
