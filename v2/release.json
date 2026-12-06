@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "0.38",
-  "apk": "Matchday-TV-0.38.apk",
-  "size": 4471532,
-  "sha256": "5d1b9a093c0597030a5212911e7f9acb839ca4960efe38264e70cb6f64cb0ef3",
-  "notes": "TV Stop button and remote focus fixes, new patterns, and My Teams first."
+  "versionCode": 39,
+  "versionName": "0.39",
+  "apk": "Matchday-TV-0.39.apk",
+  "size": 4476085,
+  "sha256": "fdc7a383b41f794b810ed789cd9229abce26ac4cf544d6fb84ac7546b1bc0ecb",
+  "notes": "Daily channel and guide refresh, a full in-player match list, and six new pattern colors."
 }
