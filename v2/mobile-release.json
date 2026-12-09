@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39",
-  "apk": "Matchday-Android-0.39.apk",
-  "size": 4459589,
-  "sha256": "d3b61f0f27d2ba1631319e4e61eb0e56de93be9e3b4693f85663db6f432c6139",
-  "notes": "Daily channel and guide refresh, a full in-player match list, and six new pattern colors."
+  "versionCode": 40,
+  "versionName": "0.40",
+  "apk": "Matchday-Android-0.40.apk",
+  "size": 4467846,
+  "sha256": "3f8061d279189f3b0958c99d264c389f6f9396c60a2b2adc40c8ffbb2f8c695c",
+  "notes": "Search games across dates and set reminders for followed teams."
 }

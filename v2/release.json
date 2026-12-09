@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39",
-  "apk": "Matchday-TV-0.39.apk",
-  "size": 4476085,
-  "sha256": "fdc7a383b41f794b810ed789cd9229abce26ac4cf544d6fb84ac7546b1bc0ecb",
-  "notes": "Daily channel and guide refresh, a full in-player match list, and six new pattern colors."
+  "versionCode": 40,
+  "versionName": "0.40",
+  "apk": "Matchday-TV-0.40.apk",
+  "size": 4484342,
+  "sha256": "1199d56a36a35ac8d47c68e7d8851b76e6e9d5520701a72a590bb9876b5cbb17",
+  "notes": "Search games across dates and set reminders for followed teams."
 }
