@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "0.40",
-  "apk": "Matchday-TV-0.40.apk",
-  "size": 4484342,
-  "sha256": "1199d56a36a35ac8d47c68e7d8851b76e6e9d5520701a72a590bb9876b5cbb17",
-  "notes": "Search games across dates and set reminders for followed teams."
+  "versionCode": 41,
+  "versionName": "0.41",
+  "apk": "Matchday-TV-0.41.apk",
+  "size": 4500788,
+  "sha256": "1d765e5fd301724ffe526f1de0a6d02ca3844c384499cb640934eb2312da5472",
+  "notes": "New TV home, Live now, Upcoming, My teams, Leagues and Catch up. Browse replays by sport, set individual game reminders and compare channels. Updated player, settings and Stadium lime theme."
 }
