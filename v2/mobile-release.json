@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "0.48",
-  "apk": "Matchday-Android-0.48.apk",
-  "size": 10363632,
-  "sha256": "62e5ddcb1a0c4f3506fca16a5b6f8ca103a3336183cdb7eb505fdbef6d84998f",
-  "notes": "Simpler playlist loading and playback controls. Open Playlist details for Xtream account information. Catch Up and Channel matching settings removed. Replay remains on finished games."
+  "versionCode": 50,
+  "versionName": "0.50",
+  "apk": "Matchday-Android-0.50.apk",
+  "size": 10392099,
+  "sha256": "16250b3138cbce0cf10ee4ad44c0e41c9b786de0cfea32fc3f1772640954582f",
+  "notes": "Encrypted backup and restore, playlist retries, storage controls and diagnostics. Watch learns from recent playback. See video resolution and available frame rates, plus Multiview warnings when a provider reports a full account."
 }
