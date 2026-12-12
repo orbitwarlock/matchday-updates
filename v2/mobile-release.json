@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.55",
-  "apk": "Matchday-Android-0.55.apk",
+  "versionCode": 56,
+  "versionName": "0.56",
+  "apk": "Matchday-Android-0.56.apk",
   "size": 10658627,
-  "sha256": "1a24603273ec4c3e2877905025e0bdddecdbc64056209ec24c1d411d654c5ad7",
-  "notes": "Simplified player controls, Live Games, channel selection, Multiview and Last Game. Open Settings for audio, video and advanced controls."
+  "sha256": "252c09b83fa45a33ba3066c63026f428161c428c269bb5a7089a562301002090",
+  "notes": "Updated player settings panel. The panel adapts to screen width and rotation."
 }

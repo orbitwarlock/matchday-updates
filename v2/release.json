@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.55",
-  "apk": "Matchday-TV-0.55.apk",
+  "versionCode": 56,
+  "versionName": "0.56",
+  "apk": "Matchday-TV-0.56.apk",
   "size": 10445198,
-  "sha256": "34b62aa8801cf3d3bc77aaa97585279e090c24f4f17fe5cd3eca1477a1929b0c",
-  "notes": "Simplified player controls, Live Games, channel selection, Multiview and Last Game. Open Settings for audio, video and advanced controls."
+  "sha256": "6a7b063289c13f7a5aeec781667fc4fd3969424a8733dd08b090c5227c6957ec",
+  "notes": "Updated player settings panel. TV now shows remote shortcuts, the Sanchez Matchday name and clearer playlist and quality badges."
 }
