@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "0.52",
-  "apk": "Matchday-Android-0.52.apk",
-  "size": 10400291,
-  "sha256": "e4c4cba39a8bffb5aaad34c987fa0b6c63a19b451700e3dcfd407db1673139f4",
-  "notes": "Swipe up in the center of the player for live games and Multiview. New brightness, volume and seek gestures, touch lock, sleep timer, quick filters and Starting Soon. Customize Home and spoiler controls in Appearance."
+  "versionCode": 54,
+  "versionName": "0.54",
+  "apk": "Matchday-Android-0.54.apk",
+  "size": 10621910,
+  "sha256": "26d85e7919af2f87ac54ce093c79bf144e1cec7209cd8ff2d6e787196bedc7f6",
+  "notes": "Pin a resizable score widget with Watch shortcuts, choose optional game and playlist alerts, and send your setup to a TV on the same network."
 }
