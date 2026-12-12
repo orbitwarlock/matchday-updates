@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.59",
-  "apk": "Matchday-TV-0.59.apk",
-  "size": 10943276,
-  "sha256": "f5e00d8a3278149ad963161b298f1c53533ee7fe3c31f16f7d03f74abc85b707",
-  "notes": "Choose which leagues appear on TV from your phone. The new welcome screen guides you through playlists, league selection and optional favorites with team and league logos."
+  "versionCode": 60,
+  "versionName": "0.60",
+  "apk": "Matchday-TV-0.60.apk",
+  "size": 10947372,
+  "sha256": "91712e8b93c6e7c498f7ac06c569d3ad4ab4b4222e0952a66a068a3f60119134",
+  "notes": "Removed the standalone Catch Up tab. Replay stays on finished events. Improved player score refresh and reduced database work for channel and guide updates."
 }
