@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.54",
-  "apk": "Matchday-TV-0.54.apk",
-  "size": 10400289,
-  "sha256": "47ff95da9fb7076e4737deeb1713779cf1e81b0556c51b21eb98680cc65f145f",
-  "notes": "Open Settings \u2192 Receive from phone to import playlists, favorite teams, leagues and shared settings from Matchday mobile 0.54."
+  "versionCode": 55,
+  "versionName": "0.55",
+  "apk": "Matchday-TV-0.55.apk",
+  "size": 10445198,
+  "sha256": "34b62aa8801cf3d3bc77aaa97585279e090c24f4f17fe5cd3eca1477a1929b0c",
+  "notes": "Simplified player controls, Live Games, channel selection, Multiview and Last Game. Open Settings for audio, video and advanced controls."
 }

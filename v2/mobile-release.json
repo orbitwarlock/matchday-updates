@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.54",
-  "apk": "Matchday-Android-0.54.apk",
-  "size": 10621910,
-  "sha256": "26d85e7919af2f87ac54ce093c79bf144e1cec7209cd8ff2d6e787196bedc7f6",
-  "notes": "Pin a resizable score widget with Watch shortcuts, choose optional game and playlist alerts, and send your setup to a TV on the same network."
+  "versionCode": 55,
+  "versionName": "0.55",
+  "apk": "Matchday-Android-0.55.apk",
+  "size": 10658627,
+  "sha256": "1a24603273ec4c3e2877905025e0bdddecdbc64056209ec24c1d411d654c5ad7",
+  "notes": "Simplified player controls, Live Games, channel selection, Multiview and Last Game. Open Settings for audio, video and advanced controls."
 }
