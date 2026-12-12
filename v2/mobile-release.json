@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "0.50",
-  "apk": "Matchday-Android-0.50.apk",
-  "size": 10392099,
-  "sha256": "16250b3138cbce0cf10ee4ad44c0e41c9b786de0cfea32fc3f1772640954582f",
-  "notes": "Encrypted backup and restore, playlist retries, storage controls and diagnostics. Watch learns from recent playback. See video resolution and available frame rates, plus Multiview warnings when a provider reports a full account."
+  "versionCode": 52,
+  "versionName": "0.52",
+  "apk": "Matchday-Android-0.52.apk",
+  "size": 10400291,
+  "sha256": "e4c4cba39a8bffb5aaad34c987fa0b6c63a19b451700e3dcfd407db1673139f4",
+  "notes": "Swipe up in the center of the player for live games and Multiview. New brightness, volume and seek gestures, touch lock, sleep timer, quick filters and Starting Soon. Customize Home and spoiler controls in Appearance."
 }
