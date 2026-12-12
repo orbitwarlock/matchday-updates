@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "0.37",
-  "apk": "Matchday-Android-0.37.apk",
-  "size": 5671834,
-  "sha256": "690858b561988e04e817bee7648e2b280fa93411dcf1d046b99992a5634a165a",
-  "notes": "Shared mobile and TV themes, three new palettes, and swipe-to-close for mobile channel and settings panels."
+  "versionCode": 46,
+  "versionName": "0.46",
+  "apk": "Matchday-Android-0.46.apk",
+  "size": 10384113,
+  "sha256": "3c9caddaf2d6e4cace6c5ecd712f5b8146a03910b887d1f329d7c35a0ea597a6",
+  "notes": "Catch Up groups recordings by game and league. Hide results, choose a channel, and start from kickoff or the whole broadcast. Search recorded shows and check Xtream channel history."
 }
