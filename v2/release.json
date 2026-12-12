@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.58",
-  "apk": "Matchday-TV-0.58.apk",
+  "versionCode": 59,
+  "versionName": "0.59",
+  "apk": "Matchday-TV-0.59.apk",
   "size": 10943276,
-  "sha256": "7a0314729bffd9301cc0ce58c08f69e7ab6e741909ea1f7233f7317ac1c6cd52",
-  "notes": "Scan the code under Settings \u2192 Set up with phone to enter a playlist and choose favorites on your home network. Fixed manual playlist fields. Live Games refreshes scores while you browse."
+  "sha256": "f5e00d8a3278149ad963161b298f1c53533ee7fe3c31f16f7d03f74abc85b707",
+  "notes": "Choose which leagues appear on TV from your phone. The new welcome screen guides you through playlists, league selection and optional favorites with team and league logos."
 }
