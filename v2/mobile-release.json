@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "0.57",
-  "apk": "Matchday-Android-0.57.apk",
-  "size": 11135842,
-  "sha256": "fc4f7fd3c2b6ab2da020fe5a47e7fd1eea8d9a4ebbe91064890c168e293eeafc",
-  "notes": "Select or deselect all soccer leagues. Includes bundled league badges and six new Meadow colors."
+  "versionCode": 58,
+  "versionName": "0.58",
+  "apk": "Matchday-Android-0.58.apk",
+  "size": 11156705,
+  "sha256": "e027918a7fb9a4937e2aa7a2dfdc8d2ca5fee616560d824561dd55d273ea73eb",
+  "notes": "Live Games refreshes scores while you browse."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "0.57",
-  "apk": "Matchday-TV-0.57.apk",
-  "size": 10922413,
-  "sha256": "596c1d2f27c813080d214ec0ffbf3d7b7f6653141b3e00b87becc3e7faa53faf",
-  "notes": "TV sidebar scrolling, shortcuts and Settings layout updated. Select or deselect all soccer leagues. Includes bundled league badges and six new Meadow colors."
+  "versionCode": 58,
+  "versionName": "0.58",
+  "apk": "Matchday-TV-0.58.apk",
+  "size": 10943276,
+  "sha256": "7a0314729bffd9301cc0ce58c08f69e7ab6e741909ea1f7233f7317ac1c6cd52",
+  "notes": "Scan the code under Settings \u2192 Set up with phone to enter a playlist and choose favorites on your home network. Fixed manual playlist fields. Live Games refreshes scores while you browse."
 }
