@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "0.40",
-  "apk": "Matchday-Android-0.40.apk",
-  "size": 4467846,
-  "sha256": "3f8061d279189f3b0958c99d264c389f6f9396c60a2b2adc40c8ffbb2f8c695c",
-  "notes": "Search games across dates and set reminders for followed teams."
+  "versionCode": 44,
+  "versionName": "0.44",
+  "apk": "Matchday-Android-0.44.apk",
+  "size": 10121357,
+  "sha256": "7a59c65e434c6ace83d23fbec92e66401cab8e2fffe43e2c4355be738d4a3311",
+  "notes": "New mobile Home with league filters, favorite teams first, individual game reminders and Catch Up. Updated player with mini player, multiview, FFmpeg audio, video stats, buffer controls and automatic stream recovery."
 }
