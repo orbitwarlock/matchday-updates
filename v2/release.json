@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.56",
-  "apk": "Matchday-TV-0.56.apk",
-  "size": 10445198,
-  "sha256": "6a7b063289c13f7a5aeec781667fc4fd3969424a8733dd08b090c5227c6957ec",
-  "notes": "Updated player settings panel. TV now shows remote shortcuts, the Sanchez Matchday name and clearer playlist and quality badges."
+  "versionCode": 57,
+  "versionName": "0.57",
+  "apk": "Matchday-TV-0.57.apk",
+  "size": 10922413,
+  "sha256": "596c1d2f27c813080d214ec0ffbf3d7b7f6653141b3e00b87becc3e7faa53faf",
+  "notes": "TV sidebar scrolling, shortcuts and Settings layout updated. Select or deselect all soccer leagues. Includes bundled league badges and six new Meadow colors."
 }

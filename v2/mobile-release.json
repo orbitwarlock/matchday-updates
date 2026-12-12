@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.56",
-  "apk": "Matchday-Android-0.56.apk",
-  "size": 10658627,
-  "sha256": "252c09b83fa45a33ba3066c63026f428161c428c269bb5a7089a562301002090",
-  "notes": "Updated player settings panel. The panel adapts to screen width and rotation."
+  "versionCode": 57,
+  "versionName": "0.57",
+  "apk": "Matchday-Android-0.57.apk",
+  "size": 11135842,
+  "sha256": "fc4f7fd3c2b6ab2da020fe5a47e7fd1eea8d9a4ebbe91064890c168e293eeafc",
+  "notes": "Select or deselect all soccer leagues. Includes bundled league badges and six new Meadow colors."
 }
