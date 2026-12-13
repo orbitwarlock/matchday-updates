@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.63",
-  "apk": "Matchday-Android-0.63.apk",
-  "size": 11173149,
-  "sha256": "4229949d04ce527f4c8e7bcd575430bb12c126cd41782940fb46caf4280891d2",
-  "notes": "Encrypted ICKX keys and one-time QR pairing between Matchday phone and TV. Additional sports, secondary guide checks for Watch and Replay, and cached channel listings."
+  "versionCode": 64,
+  "versionName": "0.64",
+  "apk": "Matchday-Android-0.64.apk",
+  "size": 11177307,
+  "sha256": "e3a3b5686011e45208558e9fd92d9b9b86beddbab148a34d903fd728ef0d43cf",
+  "notes": "Boxing broadcast times from ICKX and playlist guides. See local undercard, main card and estimated main event times on supported fight cards."
 }
