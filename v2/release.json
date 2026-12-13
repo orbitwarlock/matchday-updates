@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.60",
-  "apk": "Matchday-TV-0.60.apk",
-  "size": 10947372,
-  "sha256": "91712e8b93c6e7c498f7ac06c569d3ad4ab4b4222e0952a66a068a3f60119134",
-  "notes": "Removed the standalone Catch Up tab. Replay stays on finished events. Improved player score refresh and reduced database work for channel and guide updates."
+  "versionCode": 61,
+  "versionName": "0.61",
+  "apk": "Matchday-TV-0.61.apk",
+  "size": 10951468,
+  "sha256": "be7a15faba36dd63a9d597741778fd604a1bc1de845552e172ee090eaedb74cd",
+  "notes": "Replay keeps recent archive listings, checks for repeats without replay labels and shows possible recordings by broadcaster or team when guide history is missing."
 }
