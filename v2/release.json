@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.61",
-  "apk": "Matchday-TV-0.61.apk",
-  "size": 10951468,
-  "sha256": "be7a15faba36dd63a9d597741778fd604a1bc1de845552e172ee090eaedb74cd",
-  "notes": "Replay keeps recent archive listings, checks for repeats without replay labels and shows possible recordings by broadcaster or team when guide history is missing."
+  "versionCode": 63,
+  "versionName": "0.63",
+  "apk": "Matchday-TV-0.63.apk",
+  "size": 10963816,
+  "sha256": "ff9921d50dd3a730e6b4489029683d89ed23c3315bffcac64b817ce67a4f8115",
+  "notes": "Encrypted ICKX keys and one-time QR pairing between Matchday phone and TV. Additional sports, secondary guide checks for Watch and Replay, and cached channel listings."
 }

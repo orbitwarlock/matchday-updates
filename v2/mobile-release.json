@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.58",
-  "apk": "Matchday-Android-0.58.apk",
-  "size": 11156705,
-  "sha256": "e027918a7fb9a4937e2aa7a2dfdc8d2ca5fee616560d824561dd55d273ea73eb",
-  "notes": "Live Games refreshes scores while you browse."
+  "versionCode": 63,
+  "versionName": "0.63",
+  "apk": "Matchday-Android-0.63.apk",
+  "size": 11173149,
+  "sha256": "4229949d04ce527f4c8e7bcd575430bb12c126cd41782940fb46caf4280891d2",
+  "notes": "Encrypted ICKX keys and one-time QR pairing between Matchday phone and TV. Additional sports, secondary guide checks for Watch and Replay, and cached channel listings."
 }
