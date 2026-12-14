@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.64",
-  "apk": "Matchday-TV-0.64.apk",
-  "size": 10967974,
-  "sha256": "ae84dc891ae7f53a8ec025f38d41276310131efcef2c625e0eb945ce671dac52",
-  "notes": "Boxing broadcast times from ICKX and playlist guides. See local undercard, main card and estimated main event times on supported fight cards."
+  "versionCode": 65,
+  "versionName": "0.65",
+  "apk": "Matchday-TV-0.65.apk",
+  "size": 10972141,
+  "sha256": "3a4a6714d71114d6d69c139a7f1d909b94c0708d9a0100f86cd99f8444b0e244",
+  "notes": "Open Replays for Today or Yesterday and filter by sport. Uses catch-up channels and saved guide listings from enabled playlists. Replay on finished games is still available."
 }
