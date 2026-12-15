@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.65",
-  "apk": "Matchday-Android-0.65.apk",
-  "size": 11181474,
-  "sha256": "9128a390b6609280b58ea4298713f3f93d8760ea48f9c445aea2abfec2a2f1fe",
-  "notes": "Open Replays for Today or Yesterday and filter by sport. Uses catch-up channels and saved guide listings from enabled playlists. Replay on finished games is still available."
+  "versionCode": 67,
+  "versionName": "0.67",
+  "apk": "Matchday-Android-0.67.apk",
+  "size": 11185570,
+  "sha256": "3fbe241c53861afaf520fdf02a53b6ae5cb19912788522328e3f66ac5370fd4c",
+  "notes": "Replays combines today and yesterday in one continuous list. Each match shows when it aired. Scores start hidden and can be revealed or hidden again. Reopening Replays reuses recent results and restores your place."
 }
