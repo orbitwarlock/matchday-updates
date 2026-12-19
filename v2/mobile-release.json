@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.67",
-  "apk": "Matchday-Android-0.67.apk",
-  "size": 11185570,
-  "sha256": "3fbe241c53861afaf520fdf02a53b6ae5cb19912788522328e3f66ac5370fd4c",
-  "notes": "Replays combines today and yesterday in one continuous list. Each match shows when it aired. Scores start hidden and can be revealed or hidden again. Reopening Replays reuses recent results and restores your place."
+  "versionCode": 69,
+  "versionName": "0.69",
+  "apk": "Matchday-Android-0.69.apk",
+  "size": 11197858,
+  "sha256": "5c4c885384642fc33b7f462befa514c69334b999ac7454abc9ac39b03668c38d",
+  "notes": "Tablet improvements. Multiview follows rotation, stacks games in portrait and remembers separate layouts. Use Rotate to lock orientation and More to resize all screens."
 }
