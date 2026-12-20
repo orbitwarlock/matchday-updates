@@ -1,8 +1,8 @@
 {
-  "versionCode": 104,
-  "versionName": "1.4",
-  "apk": "Matchday-Android-1.4.apk",
-  "size": 16135907,
-  "sha256": "d4e9af8dc388f28d1d0afef9445da34982a301f545c583acac808ec1dd904451",
-  "notes": "Leagues and scores now has switches and inline up/down controls. Live TV categories can use playlist order, country groups or A\u2013Z."
+  "versionCode": 105,
+  "versionName": "1.5",
+  "apk": "Matchday-Android-1.5.apk",
+  "size": 16148195,
+  "sha256": "e3cd5a4ca090c30417bd220ce45102804c291bcf57bd3484440fa07e9f397121",
+  "notes": "Choose channel and Remind me now use the event card design. Centered stats, play-by-play and standings. Christmas is the default for users without a saved theme."
 }
