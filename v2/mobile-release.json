@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.70",
-  "apk": "Matchday-Android-0.70.apk",
-  "size": 11202016,
-  "sha256": "07ad466c4cc91440fb2c681461d22409a36375fd99a8f1028558df823d710d06",
-  "notes": "Boxing adds a 30-day calendar, full fight cards where available, fighter favorites, reminders and hidden results. Connect a personal Boxerbook key under Settings > Boxing & Boxerbook. Replays require playlist archives."
+  "versionCode": 104,
+  "versionName": "1.4",
+  "apk": "Matchday-Android-1.4.apk",
+  "size": 16135907,
+  "sha256": "d4e9af8dc388f28d1d0afef9445da34982a301f545c583acac808ec1dd904451",
+  "notes": "Leagues and scores now has switches and inline up/down controls. Live TV categories can use playlist order, country groups or A\u2013Z."
 }
