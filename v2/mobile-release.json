@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.69",
-  "apk": "Matchday-Android-0.69.apk",
-  "size": 11197858,
-  "sha256": "5c4c885384642fc33b7f462befa514c69334b999ac7454abc9ac39b03668c38d",
-  "notes": "Tablet improvements. Multiview follows rotation, stacks games in portrait and remembers separate layouts. Use Rotate to lock orientation and More to resize all screens."
+  "versionCode": 70,
+  "versionName": "0.70",
+  "apk": "Matchday-Android-0.70.apk",
+  "size": 11202016,
+  "sha256": "07ad466c4cc91440fb2c681461d22409a36375fd99a8f1028558df823d710d06",
+  "notes": "Boxing adds a 30-day calendar, full fight cards where available, fighter favorites, reminders and hidden results. Connect a personal Boxerbook key under Settings > Boxing & Boxerbook. Replays require playlist archives."
 }

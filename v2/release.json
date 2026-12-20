@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.67",
-  "apk": "Matchday-TV-0.67.apk",
-  "size": 10976237,
-  "sha256": "9396f5f3383a317c5502af729bc8d5409a4c990c9488cb01fe85de6540be23f6",
-  "notes": "Replays combines today and yesterday in one continuous list. Each match shows when it aired. Scores start hidden and can be revealed or hidden again. Reopening Replays reuses recent results and restores your place."
+  "versionCode": 70,
+  "versionName": "0.70",
+  "apk": "Matchday-TV-0.70.apk",
+  "size": 10992683,
+  "sha256": "f89ac116cbb27dcebd403f62288a7583f8a0eb7eaae7cd05563d4fbc7b3552b5",
+  "notes": "Boxing adds a 30-day calendar, full fight cards where available, fighter favorites, reminders and hidden results. Connect a personal Boxerbook key under Settings > Boxing & Boxerbook. Replays require playlist archives."
 }
