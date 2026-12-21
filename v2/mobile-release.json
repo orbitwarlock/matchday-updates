@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.5",
-  "apk": "Matchday-Android-1.5.apk",
-  "size": 16148195,
-  "sha256": "e3cd5a4ca090c30417bd220ce45102804c291bcf57bd3484440fa07e9f397121",
-  "notes": "Choose channel and Remind me now use the event card design. Centered stats, play-by-play and standings. Christmas is the default for users without a saved theme."
+  "versionCode": 106,
+  "versionName": "1.6",
+  "apk": "Matchday-Android-1.6.apk",
+  "size": 16152291,
+  "sha256": "16090b6984c42b34af6c36f1ae2ff4752809c2e07d145410eef7d1a16366feef",
+  "notes": "Replays survive app restarts and reuse completed fixtures between guide updates. Use the refresh icon for an immediate rescan."
 }
