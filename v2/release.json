@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.70",
-  "apk": "Matchday-TV-0.70.apk",
-  "size": 10992683,
-  "sha256": "f89ac116cbb27dcebd403f62288a7583f8a0eb7eaae7cd05563d4fbc7b3552b5",
-  "notes": "Boxing adds a 30-day calendar, full fight cards where available, fighter favorites, reminders and hidden results. Connect a personal Boxerbook key under Settings > Boxing & Boxerbook. Replays require playlist archives."
+  "versionCode": 300,
+  "versionName": "3.0",
+  "apk": "Matchday-TV-3.0.apk",
+  "size": 11013163,
+  "sha256": "da4529e375280bcaeb45c35b612a9f8392849a6b0b3b19b7155d318076cd3a35",
+  "notes": "TV 3.0 preview. Native Kotlin dashboard, D-pad navigation, event cards, Live TV and persistent replays. Use Menu to collapse the sidebar and Play on a game to watch. Advanced dialogs still use the existing web interface."
 }
