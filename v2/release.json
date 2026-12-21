@@ -1,8 +1,8 @@
 {
-  "versionCode": 300,
-  "versionName": "3.0",
-  "apk": "Matchday-TV-3.0.apk",
+  "versionCode": 310,
+  "versionName": "3.1",
+  "apk": "Matchday-TV-3.1.apk",
   "size": 11013163,
-  "sha256": "da4529e375280bcaeb45c35b612a9f8392849a6b0b3b19b7155d318076cd3a35",
-  "notes": "TV 3.0 preview. Native Kotlin dashboard, D-pad navigation, event cards, Live TV and persistent replays. Use Menu to collapse the sidebar and Play on a game to watch. Advanced dialogs still use the existing web interface."
+  "sha256": "81f4961b7157633fc83c3e76f4551e6a51b6957303d95002fc4800e275d9bd72",
+  "notes": "One-time TV migration. Open Matchday after installing this update and wait for Ready for TV 4.0 to confirm your settings were copied. Do not uninstall."
 }
