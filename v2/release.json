@@ -1,8 +1,8 @@
 {
-  "versionCode": 410,
-  "versionName": "4.1",
-  "apk": "Matchday-TV-4.1.apk",
-  "size": 10958919,
-  "sha256": "5212f01123f69a68bb0e0709a450e2f656a4efceab046ef40bf02bb4e3eb2c5e",
-  "notes": "Restores games and score refresh, adds large league and team grids, scrolling navigation, home import progress and theme previews. TV 4.0 can update directly."
+  "versionCode": 420,
+  "versionName": "4.2",
+  "apk": "Matchday-TV-4.2.apk",
+  "size": 10967111,
+  "sha256": "6471ef697c0a123b8eb298bca8cba2daea9c32bc908e01940d1e315fc4ba012b",
+  "notes": "New compact scoreboard and two-press Watch menu with backup channels and search. Users on versions before TV 3.1 should complete the 3.1 migration first."
 }
