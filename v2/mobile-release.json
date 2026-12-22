@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "1.6",
-  "apk": "Matchday-Android-1.6.apk",
-  "size": 16152291,
-  "sha256": "16090b6984c42b34af6c36f1ae2ff4752809c2e07d145410eef7d1a16366feef",
-  "notes": "Replays survive app restarts and reuse completed fixtures between guide updates. Use the refresh icon for an immediate rescan."
+  "versionCode": 107,
+  "versionName": "1.7",
+  "apk": "Matchday-Android-1.7.apk",
+  "size": 16209635,
+  "sha256": "41b6e148bc288b8b8e354c652d4bcf3831f168b89895f2bee94574825ab1a5f3",
+  "notes": "Native mobile settings and playlist manager, quick sync, and live channel and guide progress on Home."
 }
