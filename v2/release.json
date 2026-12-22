@@ -1,8 +1,8 @@
 {
-  "versionCode": 400,
-  "versionName": "4.0",
-  "apk": "Matchday-TV-4.0.apk",
+  "versionCode": 410,
+  "versionName": "4.1",
+  "apk": "Matchday-TV-4.1.apk",
   "size": 10958919,
-  "sha256": "d90903669c2b8eb562f1fde241710fd3f92f05f1178b39882c167b800a6f1170",
-  "notes": "Native TV dashboard, settings, sports feeds, channels and replays. Existing users should install and open TV 3.1 before 4.0 to transfer preferences."
+  "sha256": "5212f01123f69a68bb0e0709a450e2f656a4efceab046ef40bf02bb4e3eb2c5e",
+  "notes": "Restores games and score refresh, adds large league and team grids, scrolling navigation, home import progress and theme previews. TV 4.0 can update directly."
 }
