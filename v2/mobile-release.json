@@ -1,8 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0",
-  "apk": "Matchday-Android-2.0.apk",
-  "size": 19351765,
-  "sha256": "9ae4b42f7e5e6016d6296f193b210454dbfa956fa6acd30fb5f4329db1b28016",
-  "notes": "Featured scores, compact mode, live notifications, movable player and game transfer to TV 4.6."
+  "versionCode": 201,
+  "versionName": "2.1",
+  "apk": "Matchday-Android-2.1.apk",
+  "size": 19347669,
+  "sha256": "df2ca8c9dc06db48fd558871706a01cd2ae6a28cf02d102239e8d25abf4d2ab8",
+  "notes": "Centered player menus, immersive settings and stable event tabs. Removed game transfers."
 }
