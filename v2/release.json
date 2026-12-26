@@ -1,8 +1,8 @@
 {
-  "versionCode": 430,
-  "versionName": "4.3",
-  "apk": "Matchday-TV-4.3.apk",
-  "size": 24394149,
-  "sha256": "c7a614e1b2d57955874b4b173a95af136326b751be421c7907b72974308628e6",
-  "notes": "WireGuard VPN settings and On Air checks for matched channels. Boxing names and scheduled start times fixed. Migrate via 3.1 if running an older TV build."
+  "versionCode": 450,
+  "versionName": "4.5",
+  "apk": "Matchday-TV-4.5.apk",
+  "size": 14105145,
+  "sha256": "e1642def9a404ca45a9e3f2611274a65cd3fc2b30f9802b5ad9d81d8eb07b3ef",
+  "notes": "Featured Home, redesigned game details, live guide and TV navigation."
 }
