@@ -1,8 +1,8 @@
 {
-  "versionCode": 462,
-  "versionName": "4.8",
-  "apk": "Matchday-TV-4.8.apk",
-  "size": 14109241,
-  "sha256": "cea78a17b2f5003aa82f92b4a1818557e5b21c721adb9a6524fdd9a1330884e7",
-  "notes": "Header search, streamlined navigation, Replay buttons and compact settings."
+  "versionCode": 500,
+  "versionName": "5.0",
+  "apk": "Matchday-TV-5.0.apk",
+  "size": 14216126,
+  "sha256": "97354208c30da9d855b97ce9435db4357c3a4d4866764dcbd34a92675723fd93",
+  "notes": "Performance profiles, adaptive playback, logo caching and diagnostics."
 }
