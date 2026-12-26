@@ -1,8 +1,8 @@
 {
-  "versionCode": 202,
-  "versionName": "2.2",
-  "apk": "Matchday-Android-2.2.apk",
+  "versionCode": 203,
+  "versionName": "2.3",
+  "apk": "Matchday-Android-2.3.apk",
   "size": 19351765,
-  "sha256": "f355de0aa3aaea8abbabb7a3d176ed50b6dfa67a03566d6f4a5ba34db0599feb",
-  "notes": "Choose a preferred channel region in Playback settings. Quick Watch prioritizes regional matches and keeps other channels as backups."
+  "sha256": "7529363740dbdc51f054b839c8b43029dea2a90d174eafc989cacd77dbcfeb4c",
+  "notes": "Expanded Matched Channels with larger rows and a playing indicator. Player settings now dock at the right edge."
 }
