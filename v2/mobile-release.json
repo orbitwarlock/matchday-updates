@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "2.1",
-  "apk": "Matchday-Android-2.1.apk",
-  "size": 19347669,
-  "sha256": "df2ca8c9dc06db48fd558871706a01cd2ae6a28cf02d102239e8d25abf4d2ab8",
-  "notes": "Centered player menus, immersive settings and stable event tabs. Removed game transfers."
+  "versionCode": 202,
+  "versionName": "2.2",
+  "apk": "Matchday-Android-2.2.apk",
+  "size": 19351765,
+  "sha256": "f355de0aa3aaea8abbabb7a3d176ed50b6dfa67a03566d6f4a5ba34db0599feb",
+  "notes": "Choose a preferred channel region in Playback settings. Quick Watch prioritizes regional matches and keeps other channels as backups."
 }
