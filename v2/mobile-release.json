@@ -1,8 +1,8 @@
 {
-  "versionCode": 205,
-  "versionName": "2.5",
-  "apk": "Matchday-Android-2.5.apk",
-  "size": 19359957,
-  "sha256": "f7bf1c1412d3cb3e61d32d4333bf71b125660b4d030f834ee1561bdc4277399a",
-  "notes": "Mobile themes extend behind status bars and camera cutouts. US is the default channel region when no preference has been saved."
+  "versionCode": 206,
+  "versionName": "2.6",
+  "apk": "Matchday-Android-2.6.apk",
+  "size": 19364053,
+  "sha256": "3763945abe9025c623fdb543c0d251df80f533b1720eef01b7e96b2c937b9097",
+  "notes": "Watch prioritizes your preferred region. Matched Channels adds more regional feeds in the background after playback starts."
 }
