@@ -1,8 +1,8 @@
 {
-  "versionCode": 502,
-  "versionName": "5.2",
-  "apk": "Matchday-TV-5.2.apk",
-  "size": 15000894,
-  "sha256": "100058b6eea1d3fa29c8996ff9c0216afed70655c7fca9cc55f569f45d97db4b",
-  "notes": "Softer team gradients, theme-aware event cards and a redesigned matched channel panel."
+  "versionCode": 503,
+  "versionName": "5.3",
+  "apk": "Matchday-TV-5.3.apk",
+  "size": 15004990,
+  "sha256": "383cd38e1a5582d1ae518525622a363b3ff9006709d5b41ea6fded576429b38e",
+  "notes": "Faster channel matching with Smart, Instant and Comprehensive modes, game preloading, five-minute match caching and detailed diagnostics."
 }
