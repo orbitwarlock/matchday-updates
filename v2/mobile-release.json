@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "1.8",
-  "apk": "Matchday-Android-1.8.apk",
-  "size": 19081281,
-  "sha256": "1f85c240d74346cc1b691d690239ecddb30b96a5d905fa83a71e55f380f16902",
-  "notes": "WireGuard VPN settings and On Air checks for matched channels."
+  "versionCode": 200,
+  "versionName": "2.0",
+  "apk": "Matchday-Android-2.0.apk",
+  "size": 19351765,
+  "sha256": "9ae4b42f7e5e6016d6296f193b210454dbfa956fa6acd30fb5f4329db1b28016",
+  "notes": "Featured scores, compact mode, live notifications, movable player and game transfer to TV 4.6."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 450,
-  "versionName": "4.5",
-  "apk": "Matchday-TV-4.5.apk",
-  "size": 14105145,
-  "sha256": "e1642def9a404ca45a9e3f2611274a65cd3fc2b30f9802b5ad9d81d8eb07b3ef",
-  "notes": "Featured Home, redesigned game details, live guide and TV navigation."
+  "versionCode": 460,
+  "versionName": "4.6",
+  "apk": "Matchday-TV-4.6.apk",
+  "size": 14109241,
+  "sha256": "7ae1dc13acba89db208f29cab9cedc9dab8ccf38285f1e781a713c69f498ace9",
+  "notes": "Receive live games from Matchday Mobile 2.0 in Settings."
 }
