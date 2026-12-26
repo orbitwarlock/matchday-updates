@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "2.3",
-  "apk": "Matchday-Android-2.3.apk",
-  "size": 19351765,
-  "sha256": "7529363740dbdc51f054b839c8b43029dea2a90d174eafc989cacd77dbcfeb4c",
-  "notes": "Expanded Matched Channels with larger rows and a playing indicator. Player settings now dock at the right edge."
+  "versionCode": 204,
+  "versionName": "2.4",
+  "apk": "Matchday-Android-2.4.apk",
+  "size": 19359957,
+  "sha256": "822a9084323494accaeb8447325732d41cc1756f379514ae1bbc7bc694779915",
+  "notes": "Portrait player with live games and score updates, plus automatic picture-in-picture for supported phones."
 }
