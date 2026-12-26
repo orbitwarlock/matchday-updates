@@ -1,8 +1,8 @@
 {
-  "versionCode": 503,
-  "versionName": "5.3",
-  "apk": "Matchday-TV-5.3.apk",
-  "size": 15004990,
-  "sha256": "383cd38e1a5582d1ae518525622a363b3ff9006709d5b41ea6fded576429b38e",
-  "notes": "Faster channel matching with Smart, Instant and Comprehensive modes, game preloading, five-minute match caching and detailed diagnostics."
+  "versionCode": 504,
+  "versionName": "5.4",
+  "apk": "Matchday-TV-5.4.apk",
+  "size": 15021374,
+  "sha256": "94f5c8017837b847a22d0a41839f8955986ef1eb8fa6ad7ec33156c1ddef0c95",
+  "notes": "Watch prefers US channels by default. Choose a region in Player & failover. More regional matches appear in Matched Channels after playback starts."
 }
