@@ -1,8 +1,8 @@
 {
-  "versionCode": 501,
-  "versionName": "5.1",
-  "apk": "Matchday-TV-5.1.apk",
-  "size": 14996798,
-  "sha256": "0a370e690b63b93a7a652ba0e1f05f322f4d89c0ca6e6eb60611c77d5fe8cfc2",
-  "notes": "Team colors, sport-specific featured artwork, quick league ordering and LIVE badges."
+  "versionCode": 502,
+  "versionName": "5.2",
+  "apk": "Matchday-TV-5.2.apk",
+  "size": 15000894,
+  "sha256": "100058b6eea1d3fa29c8996ff9c0216afed70655c7fca9cc55f569f45d97db4b",
+  "notes": "Softer team gradients, theme-aware event cards and a redesigned matched channel panel."
 }
