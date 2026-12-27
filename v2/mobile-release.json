@@ -1,8 +1,8 @@
 {
-  "versionCode": 206,
-  "versionName": "2.6",
-  "apk": "Matchday-Android-2.6.apk",
-  "size": 19364053,
-  "sha256": "3763945abe9025c623fdb543c0d251df80f533b1720eef01b7e96b2c937b9097",
-  "notes": "Watch prioritizes your preferred region. Matched Channels adds more regional feeds in the background after playback starts."
+  "versionCode": 207,
+  "versionName": "2.7",
+  "apk": "Matchday-Android-2.7.apk",
+  "size": 19372245,
+  "sha256": "8972977a7b0bf48e6a696f996cf12153a359287fa18dddea407e30f2f25327dc",
+  "notes": "Choose from seven team color styles in Appearance. Diagonal Slash Split is the new default. Existing game layouts are unchanged."
 }

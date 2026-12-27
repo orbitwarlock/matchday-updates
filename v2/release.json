@@ -1,8 +1,8 @@
 {
-  "versionCode": 505,
-  "versionName": "5.5",
-  "apk": "Matchday-TV-5.5.apk",
-  "size": 15021374,
-  "sha256": "8275a0f671b2866b1785d4040c8f17c9a8868c01a0399a593a8118a1bebd6180",
-  "notes": "Six settings cards, QR setup under Add playlist, live theme previews and simpler player controls. Watch retries interrupted streams and switches to available backups automatically."
+  "versionCode": 506,
+  "versionName": "5.6",
+  "apk": "Matchday-TV-5.6.apk",
+  "size": 15025470,
+  "sha256": "25e0f8c7bef2eb525f823308bc0361cc1ffa9d4fad4f0ff6710aa8183020f7d5",
+  "notes": "Choose from seven team color styles in Appearance. Diagonal Slash Split is the new default. Existing game layouts are unchanged. Future updates show download progress and verification status."
 }
