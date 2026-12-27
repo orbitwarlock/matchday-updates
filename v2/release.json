@@ -1,8 +1,8 @@
 {
-  "versionCode": 504,
-  "versionName": "5.4",
-  "apk": "Matchday-TV-5.4.apk",
+  "versionCode": 505,
+  "versionName": "5.5",
+  "apk": "Matchday-TV-5.5.apk",
   "size": 15021374,
-  "sha256": "94f5c8017837b847a22d0a41839f8955986ef1eb8fa6ad7ec33156c1ddef0c95",
-  "notes": "Watch prefers US channels by default. Choose a region in Player & failover. More regional matches appear in Matched Channels after playback starts."
+  "sha256": "8275a0f671b2866b1785d4040c8f17c9a8868c01a0399a593a8118a1bebd6180",
+  "notes": "Six settings cards, QR setup under Add playlist, live theme previews and simpler player controls. Watch retries interrupted streams and switches to available backups automatically."
 }
