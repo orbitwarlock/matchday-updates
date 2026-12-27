@@ -1,8 +1,8 @@
 {
-  "versionCode": 506,
-  "versionName": "5.6",
-  "apk": "Matchday-TV-5.6.apk",
+  "versionCode": 507,
+  "versionName": "5.7",
+  "apk": "Matchday-TV-5.7.apk",
   "size": 15025470,
-  "sha256": "25e0f8c7bef2eb525f823308bc0361cc1ffa9d4fad4f0ff6710aa8183020f7d5",
-  "notes": "Choose from seven team color styles in Appearance. Diagonal Slash Split is the new default. Existing game layouts are unchanged. Future updates show download progress and verification status."
+  "sha256": "05e9d1c6e9c1f8be161a76b8756bd48a4c3bb81a4a10f693b096b8f76f232854",
+  "notes": "Teams now sit on opposite sides with scores or start times centered. Broadcast listings and actions appear in the footer. Switch to Stacked in Appearance. Press Down, then OK to use the card action."
 }

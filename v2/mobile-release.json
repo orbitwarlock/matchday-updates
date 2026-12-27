@@ -1,8 +1,8 @@
 {
-  "versionCode": 207,
-  "versionName": "2.7",
-  "apk": "Matchday-Android-2.7.apk",
-  "size": 19372245,
-  "sha256": "8972977a7b0bf48e6a696f996cf12153a359287fa18dddea407e30f2f25327dc",
-  "notes": "Choose from seven team color styles in Appearance. Diagonal Slash Split is the new default. Existing game layouts are unchanged."
+  "versionCode": 208,
+  "versionName": "2.8",
+  "apk": "Matchday-Android-2.8.apk",
+  "size": 19376341,
+  "sha256": "0cb7116be92572fd93e7aaad922654132d3563231e39abe13fd8eceecb35dba6",
+  "notes": "Teams now sit on opposite sides with scores or start times centered. Broadcast listings and actions appear in the footer. Switch to Stacked in Appearance. Smaller crests and compact spacing."
 }
