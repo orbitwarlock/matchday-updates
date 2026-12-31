@@ -1,8 +1,8 @@
 {
-  "versionCode": 209,
-  "versionName": "2.9",
-  "apk": "Matchday-Android-2.9.apk",
-  "size": 19376341,
-  "sha256": "758dd4cacee8730238cb61b35c996f520b9e2400504f069d97bafe458e924553",
-  "notes": "Android game reminders with Watch now and smarter channel ranking by league and playlist. Your preferred region stays first."
+  "versionCode": 210,
+  "versionName": "3.0",
+  "apk": "Matchday-Android-3.0.apk",
+  "size": 19380437,
+  "sha256": "63de2e178c43d5427aa8b9e372828ba543463dcdb77716806a580ed77f4c1422",
+  "notes": "Full-width replay cards with centered, single-line scores and aligned team logos."
 }
