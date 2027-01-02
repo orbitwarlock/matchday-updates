@@ -1,8 +1,8 @@
 {
-  "versionCode": 508,
-  "versionName": "5.8",
-  "apk": "Matchday-TV-5.8.apk",
-  "size": 15037758,
-  "sha256": "26a3936cbf421b43deb1b9a518dcbd08be7e091d0f84f54f79426466eaad665a",
-  "notes": "Android game reminders with Watch now and smarter channel ranking by league and playlist. Suggested games in Live Games and a Matchday preview row on compatible TV launchers."
+  "versionCode": 509,
+  "versionName": "5.9",
+  "apk": "Matchday-TV-5.9.apk",
+  "size": 15431885,
+  "sha256": "57b25b42bc4b20f211c9dfdc9f33932e9c50f0c61e6f6516612078947eb0995c",
+  "notes": "Matched channels shows current guide titles, times and progress. Look for Game listed when the guide names both teams. Preferred region and playback shortcuts are preserved."
 }
